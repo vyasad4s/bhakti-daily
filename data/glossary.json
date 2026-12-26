@@ -2,6 +2,62 @@
   "lastUpdated": "2026-10-19",
   "terms": [
     {
+      "term": "prakṛti-sthaḥ",
+      "transliteration": "prakṛti-sthaḥ",
+      "type": "",
+      "definition": "situated in material nature; embodied within its field, not identical with it.",
+      "roots": "",
+      "references": [
+        "BG 13.22"
+      ],
+      "themes": [
+        "sankhya",
+        "attachment"
+      ]
+    },
+    {
+      "term": "guṇān",
+      "transliteration": "guṇān",
+      "type": "",
+      "definition": "the qualities or modes of nature: sattva, rajas, and tamas, whose interactions shape material experience.",
+      "roots": "",
+      "references": [
+        "BG 13.22"
+      ],
+      "themes": [
+        "sankhya",
+        "attachment"
+      ]
+    },
+    {
+      "term": "guṇa-saṅgaḥ",
+      "transliteration": "guṇa-saṅgaḥ",
+      "type": "",
+      "definition": "association or attachment to the modes; the binding link Kṛṣṇa identifies.",
+      "roots": "",
+      "references": [
+        "BG 13.22"
+      ],
+      "themes": [
+        "sankhya",
+        "attachment"
+      ]
+    },
+    {
+      "term": "yoni-janmasu",
+      "transliteration": "yoni-janmasu",
+      "type": "",
+      "definition": "in births within various forms or species of life; the verse points to consequences beyond the present body.",
+      "roots": "",
+      "references": [
+        "BG 13.22"
+      ],
+      "themes": [
+        "sankhya",
+        "attachment"
+      ]
+    },
+    {
       "term": "pravṛtti (प्रवृत्ति)",
       "transliteration": "pravṛtti",
       "type": "noun",

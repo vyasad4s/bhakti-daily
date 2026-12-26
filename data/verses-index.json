@@ -1,6 +1,42 @@
 {
   "verses": [
     {
+      "date": "2026-09-05",
+      "source": "BG 13.22",
+      "chapter": 13,
+      "verse": 22,
+      "text": "Bhagavad Gita",
+      "tithi": "Kṛṣṇa Navamī until 12:24 PM → Daśamī",
+      "nakshatra": "Mṛgaśīrṣa until 12:00 PM → Ārdrā",
+      "yoga": "Siddhi until 12:14 AM September 6 → Vyatīpāta",
+      "themes": [
+        "field-and-knower",
+        "gunas",
+        "attachment",
+        "sankhya",
+        "bhakti"
+      ],
+      "tags": [
+        "#fieldandknower",
+        "#gunas",
+        "#attachment",
+        "#sankhya",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.17",
+      "sankhyaConcepts": [
+        "The conscious living being is distinct from material nature and its modes.",
+        "Association with the guṇas binds the embodied being."
+      ],
+      "keyTerms": [
+        "puruṣaḥ",
+        "prakṛti-sthaḥ",
+        "guṇān",
+        "guṇa-saṅgaḥ",
+        "yoni-janmasu"
+      ]
+    },
+    {
       "date": "2026-11-20",
       "source": "BG 18.7",
       "chapter": 18,
