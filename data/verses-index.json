@@ -1,6 +1,42 @@
 {
   "verses": [
     {
+      "date": "2026-09-06",
+      "source": "BG 13.26",
+      "chapter": 13,
+      "verse": 26,
+      "text": "Bhagavad Gita",
+      "tithi": "Kṛṣṇa Daśamī until 9:59 AM → Ekādaśī",
+      "nakshatra": "Ārdrā until 10:22 AM → Punarvasu",
+      "yoga": "Vyatīpāta until 9:10 PM → Variyān",
+      "themes": [
+        "hearing",
+        "bhakti",
+        "worship",
+        "sankhya",
+        "ekadashi"
+      ],
+      "tags": [
+        "#hearing",
+        "#bhakti",
+        "#worship",
+        "#sankhya",
+        "#ekadashi"
+      ],
+      "yogaSutraConnection": "YS I.23",
+      "sankhyaConcepts": [
+        "The conscious living being is distinct from material nature and its changing instruments.",
+        "Hearing and worship offer a devotional response to material entanglement."
+      ],
+      "keyTerms": [
+        "śrutvā",
+        "anyebhyaḥ",
+        "upāsate",
+        "śruti-parāyaṇāḥ",
+        "mṛtyum"
+      ]
+    },
+    {
       "date": "2026-09-05",
       "source": "BG 13.22",
       "chapter": 13,
