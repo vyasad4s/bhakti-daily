@@ -1,6 +1,43 @@
 {
   "verses": [
     {
+      "date": "2026-09-13",
+      "source": "BG 13.24",
+      "chapter": 13,
+      "verse": 24,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Tṛtīyā until 9:37 PM → Caturthī",
+      "nakshatra": "Citrā until 4:25 AM September 14 → Svātī",
+      "yoga": "Brahma until 3:16 AM September 14 → Aindra",
+      "themes": [
+        "field-and-knower",
+        "viveka",
+        "gunas",
+        "varaha",
+        "bhakti"
+      ],
+      "tags": [
+        "#fieldandknower",
+        "#viveka",
+        "#gunas",
+        "#varaha",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.26",
+      "sankhyaConcepts": [
+        "The living being is distinct from material nature and its modes.",
+        "Steady discernment supports devotional practice and freedom from identification with the field."
+      ],
+      "keyTerms": [
+        "vetti",
+        "puruṣam",
+        "prakṛtim",
+        "guṇaiḥ saha",
+        "sarvathā vartamānaḥ",
+        "na bhūyaḥ abhijāyate"
+      ]
+    },
+    {
       "date": "2026-09-06",
       "source": "BG 13.26",
       "chapter": 13,
