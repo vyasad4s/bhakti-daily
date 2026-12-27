@@ -1,6 +1,43 @@
 {
   "verses": [
     {
+      "date": "2026-09-18",
+      "source": "BG 14.19",
+      "chapter": 14,
+      "verse": 19,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Aṣṭamī until 5:57 AM September 19 → Navamī",
+      "nakshatra": "Jyeṣṭhā until 1:14 PM → Mūla",
+      "yoga": "Āyuṣmān until 4:58 AM September 19 → Saubhāgya",
+      "themes": [
+        "radhastami",
+        "gunas",
+        "viveka",
+        "sankhya",
+        "bhakti"
+      ],
+      "tags": [
+        "#radhastami",
+        "#gunas",
+        "#viveka",
+        "#sankhya",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.26",
+      "sankhyaConcepts": [
+        "The modes of material nature perform material activity; the conscious individual is distinct from them.",
+        "The Supreme Lord is transcendental to the modes."
+      ],
+      "keyTerms": [
+        "guṇebhyaḥ",
+        "kartāram",
+        "draṣṭā",
+        "anupaśyati",
+        "param",
+        "mad-bhāvam"
+      ]
+    },
+    {
       "date": "2026-09-17",
       "source": "BG 14.20",
       "chapter": 14,
