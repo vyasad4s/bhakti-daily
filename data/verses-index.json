@@ -1,6 +1,39 @@
 {
   "verses": [
     {
+      "date": "2026-09-17",
+      "source": "BG 14.20",
+      "chapter": 14,
+      "verse": 20,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Saptamī until 3:31 AM September 18 → Aṣṭamī",
+      "nakshatra": "Anurādhā until 10:23 AM → Jyeṣṭhā",
+      "yoga": "Prīti until 4:04 AM September 18 → Āyuṣmān",
+      "themes": [
+        "gunas",
+        "liberation",
+        "amrita",
+        "sankhya"
+      ],
+      "tags": [
+        "#gunas",
+        "#liberation",
+        "#amrita",
+        "#yoga",
+        "#sankhya"
+      ],
+      "yogaSutraConnection": "YS I.2",
+      "sankhyaConcepts": [
+        "The conscious self is distinct from the modes of material nature.",
+        "Transcending the guṇas brings freedom from material bondage."
+      ],
+      "keyTerms": [
+        "guṇān",
+        "vimuktaḥ",
+        "amṛtam"
+      ]
+    },
+    {
       "date": "2026-09-13",
       "source": "BG 13.24",
       "chapter": 13,
