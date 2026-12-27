@@ -2,6 +2,90 @@
   "lastUpdated": "2026-10-19",
   "terms": [
     {
+      "term": "sattvāt",
+      "transliteration": "sattvāt",
+      "type": "",
+      "definition": "from goodness, the mode associated here with the development of knowledge.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
+      "term": "jñānam",
+      "transliteration": "jñānam",
+      "type": "",
+      "definition": "knowledge; clear understanding rather than mere accumulation of information.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
+      "term": "rajas",
+      "transliteration": "rajas",
+      "type": "",
+      "definition": "passion, the mode of activity and attachment; here associated with greed.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
+      "term": "lobhaḥ",
+      "transliteration": "lobhaḥ",
+      "type": "",
+      "definition": "greed; the demand for more that can persist even when needs are met.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
+      "term": "tamas",
+      "transliteration": "tamas",
+      "type": "",
+      "definition": "ignorance or inertia, the obscuring mode of material nature.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
+      "term": "pramāda and moha",
+      "transliteration": "pramāda and moha",
+      "type": "",
+      "definition": "negligence or foolishness, and delusion; consequences Kṛṣṇa associates with tamas.",
+      "roots": "",
+      "references": [
+        "BG 14.17"
+      ],
+      "themes": [
+        "gunas",
+        "viveka"
+      ]
+    },
+    {
       "term": "guṇebhyaḥ",
       "transliteration": "guṇebhyaḥ",
       "type": "",
