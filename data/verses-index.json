@@ -1,6 +1,43 @@
 {
   "verses": [
     {
+      "date": "2026-09-21",
+      "source": "BG 14.7",
+      "chapter": 14,
+      "verse": 7,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Daśamī until 10:31 AM → Ekādaśī",
+      "nakshatra": "Uttarāṣāḍhā until 9:36 PM → Śravaṇa",
+      "yoga": "Atigaṇḍa → Sukarmā at 6:58 AM September 22",
+      "themes": [
+        "rajas",
+        "attachment",
+        "vamanajayanti",
+        "sankhya",
+        "bhakti"
+      ],
+      "tags": [
+        "#rajas",
+        "#attachment",
+        "#vamanajayanti",
+        "#sankhya",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.7",
+      "sankhyaConcepts": [
+        "Rajas belongs to prakṛti; the conscious individual is distinct from its movements.",
+        "Attachment to fruitive action binds the embodied living being."
+      ],
+      "keyTerms": [
+        "rajas",
+        "rāgātmakam",
+        "tṛṣṇā",
+        "saṅga",
+        "karma-saṅgena",
+        "dehinam"
+      ]
+    },
+    {
       "date": "2026-09-19",
       "source": "BG 14.17",
       "chapter": 14,
