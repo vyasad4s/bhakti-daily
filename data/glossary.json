@@ -2,6 +2,48 @@
   "lastUpdated": "2026-10-19",
   "terms": [
     {
+      "term": "abhibhūya",
+      "transliteration": "abhibhūya",
+      "type": "",
+      "definition": "having overcome or prevailed over; the verse describes relative predominance.",
+      "roots": "",
+      "references": [
+        "BG 14.10"
+      ],
+      "themes": [
+        "gunas",
+        "sankhya"
+      ]
+    },
+    {
+      "term": "prakṛti",
+      "transliteration": "prakṛti",
+      "type": "",
+      "definition": "material nature, whose modes and transformations form the changing field.",
+      "roots": "",
+      "references": [
+        "BG 14.10"
+      ],
+      "themes": [
+        "gunas",
+        "sankhya"
+      ]
+    },
+    {
+      "term": "puruṣa",
+      "transliteration": "puruṣa",
+      "type": "",
+      "definition": "the conscious individual, distinct from material nature’s transformations.",
+      "roots": "",
+      "references": [
+        "BG 14.10"
+      ],
+      "themes": [
+        "gunas",
+        "sankhya"
+      ]
+    },
+    {
       "term": "sattvam",
       "transliteration": "sattvam",
       "type": "",
