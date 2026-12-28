@@ -1,6 +1,45 @@
 {
   "verses": [
     {
+      "date": "2026-09-22",
+      "source": "BG 14.9",
+      "chapter": 14,
+      "verse": 9,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Ekādaśī until 12:13 PM → Dvādaśī",
+      "nakshatra": "Śravaṇa until 11:39 PM → Dhaniṣṭhā",
+      "yoga": "Atigaṇḍa until 6:59 AM → Sukarmā",
+      "themes": [
+        "gunas",
+        "sattva",
+        "rajas",
+        "tamas",
+        "ekadashi",
+        "bhakti"
+      ],
+      "tags": [
+        "#gunas",
+        "#sattva",
+        "#rajas",
+        "#tamas",
+        "#ekadashi",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.18",
+      "sankhyaConcepts": [
+        "The guṇas belong to prakṛti; the conscious individual is distinct from their transformations.",
+        "Each mode conditions differently; devotion directs practice beyond identification."
+      ],
+      "keyTerms": [
+        "sattvam",
+        "sukhe",
+        "rajaḥ",
+        "tamaḥ",
+        "āvṛtya",
+        "pramāde"
+      ]
+    },
+    {
       "date": "2026-09-21",
       "source": "BG 14.7",
       "chapter": 14,
