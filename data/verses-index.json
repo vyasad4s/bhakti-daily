@@ -1,6 +1,45 @@
 {
   "verses": [
     {
+      "date": "2026-09-25",
+      "source": "BG 14.8",
+      "chapter": 14,
+      "verse": 8,
+      "text": "Bhagavad Gita",
+      "tithi": "Śukla Caturdaśī until 1:37 PM → Pūrṇimā",
+      "nakshatra": "Pūrva Bhādrapadā until 2:02 AM September 26 → Uttara Bhādrapadā",
+      "yoga": "Gaṇḍa until 3:47 AM September 26 → Vṛddhi",
+      "themes": [
+        "tamas",
+        "avidya",
+        "viveka",
+        "ananta",
+        "sankhya",
+        "bhakti"
+      ],
+      "tags": [
+        "#tamas",
+        "#avidya",
+        "#viveka",
+        "#ananta",
+        "#sankhya",
+        "#bhakti"
+      ],
+      "yogaSutraConnection": "YS II.24",
+      "sankhyaConcepts": [
+        "Tamas is an obscuring mode of prakṛti, distinct from the conscious self.",
+        "Discernment and responsible practice interrupt identification with the changing field."
+      ],
+      "keyTerms": [
+        "tamas",
+        "ajñāna-jam",
+        "mohanam",
+        "pramāda",
+        "ālasya",
+        "nidrā"
+      ]
+    },
+    {
       "date": "2026-09-24",
       "source": "BG 14.11",
       "chapter": 14,
